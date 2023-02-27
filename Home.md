@@ -93,8 +93,11 @@ Test No	Proposed Test	Data Entered	Expected Result	Actual Result	Comments
 Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-Improvement, Extension or limitation
-Improvement, Extension or limitation
+I added an option to close the application when a user is done. I wanted the app to be used multiple times by a user. Whenever you use a caluculator, you don't always just do a single calculation. You often do multiple. Adding an option to close the application at the user's will as opposed to the user completing their calculation and it finishing. This gives the user greater control. Additionally, if the user makes an error and selects the close option by mistake, they can return to the main menu. Allowing more freedom and user friendly navigation.
+I did this using a close command which the user can navigate to.
+
+Currently, my application is only text based. I would like to have, if I had more time, made it have a UI. Maybe having drop down boxes where a user can select the measurements from a list as opposed to having to press numbers between 1 and 4 for their choices. In addition, they could have ext boxes to type in their measurements instead of having to go back and forth when navigating their application. This isn't very user friendly and can be tedious if a user makes a typo when using the application. If I had more time to learn, I would have liked to have made a UI to make the app easier to navigate and use.
+
 Improvement, Extension or limitation
 Improvement, Extension or limitation
 Improvement, Extension or limitation
