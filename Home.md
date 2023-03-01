@@ -56,9 +56,8 @@ The student should add a Class diagram of their completed App01 here
 
 Required Screen Shots
 Screen Shot 1
-One Sample Conversion with valid data The student must replace this screen shot with a similar one containing their name.
+![image](https://user-images.githubusercontent.com/114746439/222163717-b76dc787-a757-4ea8-bf5d-b66cf02259de.png)
 
-Screen Shot
 
 Screen Shot 2
 Entering an invalid distance. This should show a user entering an invalid number (a negative number or a number containing letters or symbols) and the system display a sensible error message and prompts the user again.
