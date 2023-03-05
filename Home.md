@@ -20,14 +20,14 @@ The application:-
 6. Allows the user to make an additional conversion and loop the program.
 7. Allow the user to close the application when they wish to close it as opposed to when they finish one conversion.
 
+## UML Design
 
-</a>Valid Black Box</h3>
-
-</body>
-
+### Activity Diagram
+![image](https://user-images.githubusercontent.com/114746439/222970783-7390b7c8-3f00-41c7-ab3b-f9e0b71ae5a2.png)
+The application is designed to restart again if the user wishes to make another conversion. Along with options to close when they want to. Hence the center option to close the application and why the diagram is a loop.
 
 Class Diagram
-The student should add a Class diagram of their completed App01 here
+![image](https://user-images.githubusercontent.com/114746439/222974684-84afe2bf-4a38-4c4d-a2a6-b315895c8a74.png)
 
 Required Screen Shots
 Screen Shot 1
