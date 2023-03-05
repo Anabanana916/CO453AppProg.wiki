@@ -75,6 +75,5 @@ Whilst I can enter metres with decimals to get an accurate calculation for heigh
 
 4. Multiple Calculations and Close Application
 Much like the previous application, I implemented code so the user can close the program and start a new calulation once their current option is finished as opposed to the application shutting itself down. Giving the user a little more control.
-
 5. If Else and Switch
 With the calculator, I wanted to try to use only Switch statements. However, I struggled to work out how to set up specific parameters with switch statements in the same fashion I was able to use the If Else statements. Large If Else statements can get messy and if they embed it can cause problems in the code which will be hard to find and resolve the issue. Switch staments keep things a little tidier and reduce margins for error.
