@@ -21,6 +21,7 @@ The application:-
 
 ### Activity Diagram
 ![image](https://user-images.githubusercontent.com/114746439/222970783-7390b7c8-3f00-41c7-ab3b-f9e0b71ae5a2.png)
+
 The application is designed to restart again if the user wishes to make another conversion. Along with options to close when they want to. Hence the center option to close the application and why the diagram is a loop.
 
 ### Class Diagram
