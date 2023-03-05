@@ -34,6 +34,8 @@ Obese Class III | >= 40.0
 
 ### UML Activity Diagram
 
+![image](https://user-images.githubusercontent.com/114746439/222982095-246355d8-65ae-4bb6-a8e6-9d22e0d82dac.png)
+
 ### UML Class Diagram
 
 ## Testing
@@ -55,19 +57,10 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 08 | Obese Class 2 | weight = 120 KG, height = 1.8 metres | You are obese class two | You are obese class two | Results as expected 
 09 | Obese Class 3 | weight = 135 KG, height = 1.8 metres | You are obese class three | You are obese class three  | Results as expected 
 
-<p><em></em></p><!--EndFragment-->
-</body>
-</html>
+## Evaluation
 
-
-
-<p><em>The student should add five limitations or useful extensions that could be added to the application</em></p>
-<ol>
-<li>Improvement, Extension or limitation</li>
-<li>Improvement, Extension or limitation</li>
-<li>Improvement, Extension or limitation</li>
-<li>Improvement, Extension or limitation</li>
-<li>Improvement, Extension or limitation</li>
-</ol><!--EndFragment-->
-</body>
-</html>
+1. Improvement, Extension or limitation
+2. Improvement, Extension or limitation
+3. Improvement, Extension or limitation
+4. Improvement, Extension or limitation
+5. Improvement, Extension or limitation
