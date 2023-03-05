@@ -7,7 +7,7 @@ This App allows the user to convert distances measured in one unit of distance i
 ## User Requirements
 
 ### Features
-The application:-
+The application:
 
 1. Outputs a heading with the name of the application and the name of the programmer.
 2. Input feet, miles or metres and convert it into feet, miles or metres.
