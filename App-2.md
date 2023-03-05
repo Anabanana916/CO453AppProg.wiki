@@ -38,6 +38,8 @@ Obese Class III | >= 40.0
 
 ### UML Class Diagram
 
+![image](https://user-images.githubusercontent.com/114746439/222990385-659d7afd-6494-4a78-957e-32260b27d4ee.png)
+
 ## Testing
 
 ### Unit Testing
@@ -61,9 +63,18 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 
 1. UI
 An addition I could make to the application is to impliment a UI system. Whilst text based systems are usually faster to run due to no demand for graphics, they're not as simple and user friendly as applications with a UI. Having a UI would allow for a user to easily enter details for the BMI calculator and the details regarding groups that fall outside of accurate statistics for the BMI calculator would not have to be reprinted over and over again when a calculation is being done. It could just be displayed seperate to the calculation. 
-2. Flexible calculations
-Whilst the brief called for metric and imperial, I feel my method of allowing the user to select the either of two seperate height and weight measurements makes for a more flexible experience for the user. My BMI calculator does not restrict a user to only having a calculation done in feet and stone or metres and KGs. It can be a mix and still get an accurate result.
-3. Limited accuracy
 
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. Interchangable Calculations
+Whilst the brief called for metric and imperial, I feel my method of allowing the user to select the either of two seperate height and weight measurements makes for a more flexible experience for the user. My BMI calculator does not restrict a user to only having a calculation done in feet and stone or metres and KGs. It can be a mix and still get an accurate result.
+
+3. Limited Accuracy
+
+![image](https://user-images.githubusercontent.com/114746439/222986617-410f1346-541b-4997-90ae-e6770f1e6723.png)
+
+Whilst I can enter metres with decimals to get an accurate calculation for height (as with KGs), I cannot do the same with stone and feet. Due to there being 14 pounds in a stone and 12 inches in height, having the user enter a decimal would not yeild accurate results. 14.5 stone is not the same as 14 stone and 5 pounds. I did attempt a calculation (see screen shot above) that would allow the user to enter both pounds and inches and have them converted so the BMI calculation could factor them in. However, I had issues and was missing something that would have made it work and kept having errors. If I were to redo this application, I would like to have found the correct solution to this issue. Possibly having both the stone and feet options having a second input where the user could enter the pound and inches which could then be added on. Or I could have just used pounds instead of stone or added them as seperate choices for the user.
+
+4. Multiple Calculations and Close Application
+Much like the previous application, I implemented code so the user can close the program and start a new calulation once their current option is finished as opposed to the application shutting itself down. Giving the user a little more control.
+
+5. If Else and Switch
+With the calculator, I wanted to try to use only Switch statements. However, I struggled to work out how to set up specific parameters with switch statements in the same fashion I was able to use the If Else statements. Large If Else statements can get messy and if they embed it can cause problems in the code which will be hard to find and resolve the issue. Switch staments keep things a little tidier and reduce margins for error.
