@@ -59,8 +59,11 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 
 ## Evaluation
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. UI
+An addition I could make to the application is to impliment a UI system. Whilst text based systems are usually faster to run due to no demand for graphics, they're not as simple and user friendly as applications with a UI. Having a UI would allow for a user to easily enter details for the BMI calculator and the details regarding groups that fall outside of accurate statistics for the BMI calculator would not have to be reprinted over and over again when a calculation is being done. It could just be displayed seperate to the calculation. 
+2. Flexible calculations
+Whilst the brief called for metric and imperial, I feel my method of allowing the user to select the either of two seperate height and weight measurements makes for a more flexible experience for the user. My BMI calculator does not restrict a user to only having a calculation done in feet and stone or metres and KGs. It can be a mix and still get an accurate result.
+3. Limited accuracy
+
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
