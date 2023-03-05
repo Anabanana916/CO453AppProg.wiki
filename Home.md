@@ -4,12 +4,15 @@
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
-01 | Miles to Feet | miles = 2.0 | 10560 |   |  
-02 | Feet to Miles | feet = 10560 | 2.0 |   |  
-03 | Miles to Metres | metres = 2.0 | 3218.69 |   |  
-04 | Metres to Miles | metres = 3218.69 | 2.0 |   |  
-05 | Metres to Feet | metres = 2.0 | 6.56168 |   |  
-06 | Feet to Metres | feet = 6.56168 | 2.0 |   |  
+01 | Miles to Feet | miles = 2 | 10560 | 10560  |  Results as expected
+02 | Feet to Miles | feet = 10560 | 2 | 2  |  Results as expected
+03 | Miles to Metres | metres = 2.0 | 3218.68 | 3218.68  |  Results as expected
+04 | Metres to Miles | metres = 3218.68 | 2 | 2  |  Results as expected
+05 | Metres to Feet | metres = 2.0 | 6.56168 |  6.56168 |  Results as expected
+06 | Feet to Metres | feet = 6.56168 | 2 |  2 |  Results as expected
+07 | Feet to Feet | feet = 1 | 1 |  1 |  Results as expected
+08 | Metres to Metres | metres = 1 | 1 |  1 |  Results as expected
+09 | Miles to Miles | miles = 1 | 1 |  1 |  Results as expected
 
 <h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-evaluation" class="anchor" aria-hidden="true" href="https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter#evaluation" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Evaluation</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><em style="box-sizing: border-box;">The student should add five limitations or useful extensions that could be added to the application</em></p><ol style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 0px !important; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">Improvement, Extension or limitation</li><li style="box-sizing: border-box; margin-top: 0.25em;">Improvement, Extension or limitation</li><li style="box-sizing: border-box; margin-top: 0.25em;">Improvement, Extension or limitation</li><li style="box-sizing: border-box; margin-top: 0.25em;">Improvement, Extension or limitation</li><li style="box-sizing: border-box; margin-top: 0.25em;">Improvement, Extension or limitation</li></ol><!--EndFragment-->
 </body>
@@ -18,38 +21,22 @@ Description
 This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
 
 User Requirements
-Basic Features (45%)
-The application should:-
+Features
+The application:-
 
-Output a heading with the name of the application and the name of the programmer.
-Input any valid distance measured in miles
-Convert that distance into feet
-Output the equivalent distance in feet
-Input a distance in feet and convert it to miles
-Input a distance in miles and convert it to metres
-The input and output should accept numbers that include the decimal point.
-This app can use the fact that 1.0 miles is exactly 5280 feet.
-This app can use the fact that 1.0 miles contains 1609.34 metres
+Outputs a heading with the name of the application and the name of the programmer.
+Input feet, miles or metres and convert it into feet, miles or metres.
+Can accept input and output in decimals.
+Allows the users to select the from distance and the to distance and convert them.
+Outputs the conversion of the input and the converted distance in the correct measurements selected.
+Allows the user to make an additional conversion and loop the program.
+Allow the user to close the application when they wish to close it as opposed to when they finish one conversion.
 
-Advanced Features (75%)
-To develop these advanced features the whole application needs to be refactored and needs to make use of a static library class in order to avoid a serious amount of code duplication.
-
-The Application should:
-
-Prompt the user to select which unit to convert from (Miles, Feet or Metres)
-Prompt the user to select which unit to convert to (Miles, feet or Metres)
-Convert the from distance entered into the to distance using the selected units.
-Output the distance in the to distance units.
 Output an error message when an invalid distance is entered
 Output an error message when an invalid unit choice is entered
 Outstanding Features (>=85%)
 Only one of the the following features is required to achieve an outstanding application
 
-A Mobile Phone App version of the distance converter or
-A console version that offers a choice of at least 6 different units of length ([See Unit Converters](https://www.unitconverters.net/))
-UML Design
-Activity Diagram
-The student should replace this diagram with their own activity or use case diagram using a different colour other than blue. Activity Diagram
 
 Class Diagram
 The student should add a Class diagram of their completed App01 here
