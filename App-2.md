@@ -74,6 +74,9 @@ Whilst the brief called for metric and imperial, I feel my method of allowing th
 Whilst I can enter metres with decimals to get an accurate calculation for height (as with KGs), I cannot do the same with stone and feet. Due to there being 14 pounds in a stone and 12 inches in height, having the user enter a decimal would not yeild accurate results. 14.5 stone is not the same as 14 stone and 5 pounds. I did attempt a calculation (see screen shot above) that would allow the user to enter both pounds and inches and have them converted so the BMI calculation could factor them in. However, I had issues and was missing something that would have made it work and kept having errors. If I were to redo this application, I would like to have found the correct solution to this issue. Possibly having both the stone and feet options having a second input where the user could enter the pound and inches which could then be added on. Or I could have just used pounds instead of stone or added them as seperate choices for the user.
 
 4. Multiple Calculations and Close Application
+
 Much like the previous application, I implemented code so the user can close the program and start a new calulation once their current option is finished as opposed to the application shutting itself down. Giving the user a little more control.
+
 5. If Else and Switch
+
 With the calculator, I wanted to try to use only Switch statements. However, I struggled to work out how to set up specific parameters with switch statements in the same fashion I was able to use the If Else statements. Large If Else statements can get messy and if they embed it can cause problems in the code which will be hard to find and resolve the issue. Switch staments keep things a little tidier and reduce margins for error.
