@@ -1,6 +1,3 @@
-<html>
-<body>
-
 # App01: Distance Converter
 
 ## Description
