@@ -49,15 +49,30 @@ Obese Class III | >= 40.0
 ### Black Box
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
-01 | Metres and KG | weight = 80 KG, height = 1.9 metres | BMI = 22.16 | BMI = 22.16  | Results as expected
-02 | Stone and Feet | weight = 16 stone, height = 6 feet | BMI = 30.38 | BMI = 30.38  | Results as expected
-03 | Negative input | weight = -9 KG | Invalid input. Please enter a number greater than 0 | Invalid input. Please enter a number greater than 0  | Results as expected
-04 | Underweight | weight = 8 stone, height = 1.8 metres | You are underweight | You are underweight | Results as expected
-05 | Normal | weight = 80 KG stone, height = 6 feet | You are normal weight | You are normal weight | Results as expected
-06 | Overweight | weight = 100 KG, height = 1.6 metres | You are overweight | You are overweight | Results as expected
-07 | Obese Class 1 | weight = 100 KG, height = 1.8 metres | You are obese class one | You are obese class one | Results as expected
-08 | Obese Class 2 | weight = 120 KG, height = 1.8 metres | You are obese class two | You are obese class two | Results as expected 
-09 | Obese Class 3 | weight = 135 KG, height = 1.8 metres | You are obese class three | You are obese class three  | Results as expected 
+01 | Low UnderWeight | weight = 60 KG, height = 1.9 metres | BMI = 16.62 | BMI = 16.62  | Results as expected
+02 | High UnderWeight | weight = 65 KG, height = 1.9 metres | BMI = 18.01 | BMI = 18.01 | Results as expected
+03 | Low Normal | weight = 70 KG, height = 1.9 metres | BMI = 19.39 | BMI = 19.39 | Results as expected
+04 | High Normal | weight = 90 KG , height = 1.9 metres | BMI = 24.93 | BMI = 24.93 | Results as expected
+05 | Low Overweight | weight = 95 KG , height = 1.9 metres | BMI = 26.32 | BMI = 26.32 | Results as expected
+06 | High Overweight | weight = 105 KG, height = 1.9 metres | BMI = 29.09 | BMI = 29.09 | Results as expected
+07 | Low Obese Class 1 | weight = 110 KG, height = 1.9 metres | BMI = 30.47 | BMI = 30.47 | Results as expected
+08 | High Obese Class 1 | weight = 125 KG, height = 1.9 metres | BMI = 34.63 | BMI = 34.63 | Results as expected
+09 | Low Obese Class 2 | weight = 135 KG, height = 1.9 metres | BMI = 36.01 | BMI = 36.01 | Results as expected
+10 | High Obese Class 2 | weight = 140 KG, height = 1.9 metres | BMI = 38.78 | BMI = 38.78 | Results as expected
+11 | Low Obese Class 3 | weight = 145 KG, height = 1.9 metres | BMI = 40.17 | BMI = 40.17 | Results as expected
+12 | High Obese Class 2 | weight = 160 KG, height = 1.9 metres | BMI = 44.32 | BMI = 44.32 | Results as expected
+13 | Low UnderWeight | weight = 8 stone, height = 6 feet | BMI = 15.19 | BMI = 15.19  | Results as expected
+14 | High UnderWeight | weight = 9 stone, height = 6 feet | BMI = 17.09 | BMI = 17.09 | Results as expected
+15 | Low Normal | weight = 10 stone, height = 6 feet | BMI = 18.99 | BMI = 18.99 | Results as expected
+16 | High Normal | weight = 12 stone, height = 6 feet | BMI = 22.79 | BMI = 22.79 | Results as expected
+17 | Low Overweight | weight = 14 stone, height = 6 feet | BMI = 26.58 | BMI = 26.58 | Results as expected
+18 | High Overweight | weight = 15 stone, height = 6 feet | BMI = 28.48 | BMI = 28.48 | Results as expected
+19 | Low Obese Class 1 | weight = 16 stone, height = 6 feet | BMI = 30.38 | BMI = 30.38 | Results as expected
+20 | High Obese Class 1 | weight = 18 stone, height = 6 feet | BMI = 34.18 | BMI = 34.18 | Results as expected
+21 | Low Obese Class 2 | weight = 19 stone, height = 6 feet | BMI = 36.08 | BMI = 36.08 | Results as expected
+22 | High Obese Class 2 | weight = 21 stone, height = 6 feet | BMI = 39.87 | BMI = 39.87 | Results as expected
+23 | Low Obese Class 3 | weight = 22 stone, height = 6 feet | BMI = 41.77 | BMI = 41.77 | Results as expected
+24 | Low Obese Class 3 | weight = 24 stone, height = 6 feet | BMI = 45.57 | BMI = 45.57 | Results as expected
 
 ## Evaluation
 
