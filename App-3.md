@@ -32,12 +32,15 @@ to be inserted by the student
 ### Console Screen Shot
 
 Display Grades
+
 ![image](https://user-images.githubusercontent.com/114746439/225752069-b1ab8c5e-13de-43f5-9fd0-7532530a7bd1.png)
 
 Display Stats
+
 ![image](https://user-images.githubusercontent.com/114746439/225752109-bd6a9112-466b-4e47-9b37-292b5feccfb9.png)
 
 Display Grade Profiles
+
 ![image](https://user-images.githubusercontent.com/114746439/225752178-97757434-0c70-40cf-af76-7bb0082aaad0.png)
 
 
@@ -65,4 +68,5 @@ This application does not allow the user a method of setting up and saving the s
 
 You can see with the above screen shots, a number of students got the exact same grade. For some reason, this made the highest grade not show. I think the current code can only display the highest or lowest grade if only one person got that specific grade. Maybe an if statement and loop can be used to print multiple names if multiple students get the high or low mark.
 
-Improvement, Extension or limitation
+### Subject Grades
+The grades are not spectified for a specific subject. It would be interesting to have an option to enter and display grade for multiple subjects. Maybe having an option to compare who got the highest grade for each subject and having them displayed and seeing what a student's best and worst subject is.
