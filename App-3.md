@@ -25,8 +25,10 @@ Mark Range	Grade	Classification
 ![image](https://user-images.githubusercontent.com/114746439/225750282-102067a4-181b-4d0e-a491-ecb7d9f87a84.png)
 
 
-UML: Class Diagram
-to be inserted by the student
+## UML: Class Diagram
+
+![image](https://user-images.githubusercontent.com/114746439/225879857-76f32ff0-c3d6-4a81-a3d4-d0fb1486a6b6.png)
+
 
 ## Testing
 ### Console Screen Shot
