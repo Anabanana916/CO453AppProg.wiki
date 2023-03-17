@@ -12,12 +12,13 @@ Calculate and display a grade profile (the percentage of students obtaining each
 
 ## Ranges:
 
-Mark Range	Grade	Classification
-70-100	 A	First Class
-60-69	 B	Upper Second Class
-50-59	 C	Lower Second Class
-40-49	 D	Third Class
-0-39	 F	Fail
+Mark Range | Grade | Classification
+-- | -- | --
+70-100 | A | First Class
+60-69 | B | Upper Second Class
+50-59 | C | Lower Second Class
+40-49 | D | Third Class
+0-39 | F | Fail
 
 ## Design
 ### UML: Use Case Diagram
