@@ -27,7 +27,25 @@ to be inserted by the student
 
 ## Testing
 
-Just add a screen shot of the 9 features listed
+### Display default messages on feed
+I created some messages to display on the feed by default.
+
+![image](https://user-images.githubusercontent.com/114746439/228958803-378ab152-3fa1-4e67-a480-4593814786fb.png)
+
+### Post Message
+
+![image](https://user-images.githubusercontent.com/114746439/228959082-b324fa31-fd44-42a6-aeb5-7821e04fdfa5.png)
+
+![image](https://user-images.githubusercontent.com/114746439/228959222-d966ed80-8907-4a0c-ae77-5271e5dc58f3.png)
+
+### Display both new post and image messages
+
+![image](https://user-images.githubusercontent.com/114746439/228959328-401df50e-529a-4482-bbdb-332f12d81194.png)
+
+### Image Message
+
+![image](https://user-images.githubusercontent.com/114746439/228959181-cc012a6f-d391-4898-9224-3a5c6a46295c.png)
+
 
 ## Black Box Testing
 
