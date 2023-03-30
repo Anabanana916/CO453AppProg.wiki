@@ -36,9 +36,9 @@ I created some messages to display on the feed by default.
 
 ![image](https://user-images.githubusercontent.com/114746439/228959082-b324fa31-fd44-42a6-aeb5-7821e04fdfa5.png)
 
-![image](https://user-images.githubusercontent.com/114746439/228959222-d966ed80-8907-4a0c-ae77-5271e5dc58f3.png)
-
 ### Image Message
+
+![image](https://user-images.githubusercontent.com/114746439/228959222-d966ed80-8907-4a0c-ae77-5271e5dc58f3.png)
 
 ![image](https://user-images.githubusercontent.com/114746439/228959181-cc012a6f-d391-4898-9224-3a5c6a46295c.png)
 
