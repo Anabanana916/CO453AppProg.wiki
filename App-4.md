@@ -23,7 +23,7 @@ to be inserted by the student
 
 ### UML: Class Diagram
 
-to be replaced by the student Class Diagram
+![image](https://user-images.githubusercontent.com/114746439/228957431-d2465347-f834-48e2-a658-ba64ce3eb97f.png)
 
 ## Testing
 
