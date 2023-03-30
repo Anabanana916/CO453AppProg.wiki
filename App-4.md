@@ -60,13 +60,21 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 
 <!--EndFragment-->
 
-
 ## Evaluation
 
 The student should add five limitations or useful extensions that could be added to the application
 
-    Improvement, Extension or limitation
-    Improvement, Extension or limitation
-    Improvement, Extension or limitation
-    Improvement, Extension or limitation
-    Improvement, Extension or limitation
+### You cannot like or comment on the posts
+Due to how this application has been made, users cannot interact with posts. You cannot like or comment on the posts. This is a very key feature across all social media platforms so lacking this feature makes this application very bland a poor option for social media. Interactions and activity drive social platforms. If I were to redo this application, I would make a web based UI so users can interact with posts since this console version makes interactions very difficult.
+
+### Minimum and Maximum characters
+To reduce spam, social media platforms use character limits. Implementing a minimum and maximum character or word limit would be a useful function to add to the application. Possibly being implemented through an if else statement and looping around to the user making the post whilst they do not meet the minimum conditions. However, this could be flexible for the image posts so users can post an image without text but the minimum character/ word count would apply to message posts.
+
+### Images not actual files
+Due to this application being console based, you cannot upload actual images through posts. I typed out the image file type as part of the test. Whilst it displays that data correctly, it's not really an image. If I remade this application as a web application as opposed to console, I could look to add a feature where users can upload and post actual images and not just text made to look like image files.
+
+### View profiles
+On social media platforms, you can click on a user and see their posts on their profile. This application does not have that feature. You can only see posts made. If I remade this application as a web application, I could look to implement a feature that would allow for a user to click on an author profile to see their posts and display information the author wants on display. Perhaps even adding an option for users to customise their profiles to their own design preferences.
+
+### Delete posts
+With this application, users can only make posts. There is no option to delete a post. I could add an additional options which allows a user to go through their own previous posts and delete the post they want gone. This could easily be done in console or web application had I had the time to develop these options.
