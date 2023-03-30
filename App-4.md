@@ -53,12 +53,10 @@ I created some messages to display on the feed by default.
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
-01 | Miles to Feet | miles = 2.0 | 10560 |   |  
-02 | Feet to Miles | feet = 10560 | 2.0 |   |  
-03 | Miles to Metres | metres = 2.0 | 3218.69 |   |  
-04 | Metres to Miles | metres = 3218.69 | 2.0 |   |  
-05 | Metres to Feet | metres = 2.0 | 6.56168 |   |  
-06 | Feet to Metres | feet = 6.56168 | 2.0 |   |  
+01 | Display default posts | Selected option 3, no input | Displays default posts on feed | Displays default posts on feed  | Results as expected 
+02 | Post message | Input user name and message | Message displays on feed | Message displays on feed | Results as expected 
+03 | Image post | Input user name, file and description | Display user name, file and description | Display user name, file and description | Results as expected 
+04 | Display both new posts | create both an image and message post as before | Both will display | Both display | Results as expected 
 
 <!--EndFragment-->
 
