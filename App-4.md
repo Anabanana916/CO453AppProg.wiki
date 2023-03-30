@@ -38,13 +38,13 @@ I created some messages to display on the feed by default.
 
 ![image](https://user-images.githubusercontent.com/114746439/228959222-d966ed80-8907-4a0c-ae77-5271e5dc58f3.png)
 
-### Display both new post and image messages
-
-![image](https://user-images.githubusercontent.com/114746439/228959328-401df50e-529a-4482-bbdb-332f12d81194.png)
-
 ### Image Message
 
 ![image](https://user-images.githubusercontent.com/114746439/228959181-cc012a6f-d391-4898-9224-3a5c6a46295c.png)
+
+### Display both new post and image messages
+
+![image](https://user-images.githubusercontent.com/114746439/228959328-401df50e-529a-4482-bbdb-332f12d81194.png)
 
 
 ## Black Box Testing
