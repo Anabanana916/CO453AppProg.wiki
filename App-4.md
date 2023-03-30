@@ -19,7 +19,7 @@ The user can:-
 
 ### UML: Use Case Diagram
 
-to be inserted by the student
+![image](https://user-images.githubusercontent.com/114746439/228969848-ee2b725c-0574-452c-b5a1-8d634e80b041.png)
 
 ### UML: Class Diagram
 
