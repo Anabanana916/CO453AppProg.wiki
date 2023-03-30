@@ -31,7 +31,19 @@ Just add a screen shot of the 9 features listed
 
 ## Black Box Testing
 
-NONE
+<!--StartFragment-->
+
+Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
+-- | -- | -- | -- | -- | --
+01 | Miles to Feet | miles = 2.0 | 10560 |   |  
+02 | Feet to Miles | feet = 10560 | 2.0 |   |  
+03 | Miles to Metres | metres = 2.0 | 3218.69 |   |  
+04 | Metres to Miles | metres = 3218.69 | 2.0 |   |  
+05 | Metres to Feet | metres = 2.0 | 6.56168 |   |  
+06 | Feet to Metres | feet = 6.56168 | 2.0 |   |  
+
+<!--EndFragment-->
+
 
 ## Evaluation
 
